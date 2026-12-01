@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "9.0.1"
+  version: "9.0.2"
   python_check_max: "3.15"
 
 package:
@@ -11,11 +11,11 @@ package:
 
 source:
   - url: https://files.pythonhosted.org/packages/source/c/cyclonedx-bom/cyclonedx_bom-${{ version }}.tar.gz
-    sha256: 1647265d0d8471b561ed86d61eb8a99ae873b25736fbda754c5702daeac5ecb8
+    sha256: 0a5ef63f9e22fd68058fa775666cfd5c77b5764911e56f2094f6d0ffad81973d
     target_directory: dist
   # pypi sdist does not include all test data
   - url: https://github.com/CycloneDX/cyclonedx-python/archive/refs/tags/v${{ version }}.tar.gz
-    sha256: b693f8ba16de6eceb67243b1a3d44b4d0f99c1d87d70a39e25cd163a4e6ba9ac
+    sha256: cf1cffe51e3ecca9b0ab69ddf08db2e345e6745c9417e047bcf00db3cac500e8
     target_directory: src
 
 build:
